@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">แอปปุ่มมหัศจรรย์</string>
+    <string name="welcome_message">ยินดีต้อนรับ</string>
+    <string name="button_text">กดฉันสิ!</string>
+</resources>
